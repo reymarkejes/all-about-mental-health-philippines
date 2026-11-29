@@ -1,0 +1,26 @@
+/* responsive.css: tablet and phone adjustments (mobile-first fixes) */
+@media (max-width:860px){
+ .menu-btn{display:grid;place-items:center}
+ nav{flex-wrap:wrap;padding:9px 0}
+ .brand{font-size:1rem;min-width:0}
+ .nav-links{display:none;flex-direction:column;width:100%;gap:0;padding:6px 0 12px;border-top:1px solid rgba(244,251,246,.2);margin-top:8px}
+ .nav-links.open{display:flex}
+ .nav-links a{display:block;padding:13px 4px;min-height:44px;font-size:1.05rem;border-bottom:1px solid rgba(244,251,246,.1)}
+ .nav-links a[aria-current="page"]{border-bottom:1px solid var(--gold)}
+}
+@media (max-width:760px){
+ body{font-size:1rem}.wrap{padding:0 16px}
+ .hero{padding:44px 0 56px}.page-hero{padding:36px 0 44px}
+ h1{font-size:clamp(2rem,9vw,2.6rem)}.hero p{font-size:1.08rem}
+ section{padding:48px 0}.corner{padding:18px;border-radius:22px}
+ .cta{flex-direction:column}.cta .btn{width:100%;text-align:center}
+ .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats b{font-size:1.6rem}.stats div{font-size:.85rem;line-height:1.3}
+ .tabs button{flex:1 1 100%}.moods{grid-template-columns:repeat(2,1fr)}
+ .grid{grid-template-columns:1fr}.crisis{padding:20px}
+ input,select,textarea{font-size:16px} /* stops iOS zoom on focus */
+}
+@media (max-width:420px){.brand span{font-size:.92rem}.orb{width:130px;height:130px}}
+
+/* footer responsive */
+@media (max-width:980px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr;gap:28px}footer{padding-top:40px}.foot-bottom{flex-direction:column}}
