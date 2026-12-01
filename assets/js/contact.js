@@ -2,7 +2,7 @@
    To use a real form service later (Formspree, Netlify Forms, etc.), replace the mailto block with a fetch() POST. */
 (function(){
  var f=document.getElementById('contact-form');if(!f)return;
- var s=document.getElementById('form-status'),TO='allaboutmentalhealth2021@gmail.com';
+ var s=document.getElementById('form-status'),TO='allaboutmentalph.2025@gmail.com';
  f.addEventListener('submit',function(e){
   e.preventDefault();
   var n=f.name.value.trim(),em=f.email.value.trim(),t=f.topic.value,m=f.message.value.trim();

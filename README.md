@@ -1,61 +1,43 @@
-# All About Mental Health PH: Website Project
+# All About Mental Health PH (AAMH-PH): Website
 
-A fast, accessible, SEO-ready static website (pure HTML, CSS, JavaScript; no build step) for **All About Mental Health PH**.
+A fast, accessible, SEO-ready static website (pure HTML, CSS, JavaScript; no build step). Content comes from the founder's `WEBSITE.docx`; the look follows his sample design: deep forest green, white and mint, clean sans-serif type, rounded photo cards, and dark-green call-to-action cards.
 
 ## Project structure
-
 ```
 all-about-mental-health-philippines/
-├── index.html              Home: hero, about, Pahinga Corner, programs, events, crisis help, FAQ
+├── index.html              Home: hero, who we are, vision & mission, Pahinga Corner, latest initiatives, crisis help, FAQ
 ├── pages/
-│   ├── about.html          Mission, beliefs, how we work
-│   ├── services.html       Programs & services (seminars, campaigns, outreach)
-│   ├── portfolio.html      Events & highlights (photo placeholders)
-│   └── contact.html        Contact form + direct contacts
+│   ├── about.html          Background, story, what we do, founder, vision & mission, core values
+│   ├── programs.html       Programs & Initiatives (key programs, latest events, campaigns)
+│   ├── get-involved.html   5 ways to get involved
+│   └── contact.html        Facebook, email, location + contact form
 ├── assets/
-│   ├── css/
-│   │   ├── style.css       Theme colors/fonts (CSS variables), layout, components, dark mode
-│   │   ├── responsive.css  Tablet/phone adjustments
-│   │   └── animations.css  Breathing orb + entrance effects (respects reduced-motion)
-│   ├── js/
-│   │   ├── main.js         Pahinga Corner (breathing + mood check-in), footer year
-│   │   └── contact.js      Contact form validation, opens visitor's email app
-│   ├── images/             logo.svg + put photos here
-│   └── icons/              favicon.svg
+│   ├── css/  style.css (theme + components) · responsive.css · animations.css
+│   ├── js/   main.js (menu, Pahinga Corner) · contact.js (form → opens email app)
+│   ├── images/             logo.svg + photo slots (see assets/images/README.txt)
+│   └── icons/              favicon.ico, favicon-32.png, icon-192/512.png, apple-touch-icon.png
 └── README.md
 ```
 
-## Run locally
-Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
-
-## Design system
-| Token | Color | Source |
+## Design system (from the founder's sample)
+| Token | Color | Use |
 |---|---|---|
-| `--forest` | #0B4A2F | Cover photo gradient |
-| `--emerald` | #14935A | Cover photo gradient |
-| `--lime` | #7BC043 | Green ribbon |
-| `--gold` | #F5A800 | Sun on the brain logo |
-| `--bg` | #FFF9EC | Warm cream |
+| `--forest` | #064A2A | Header, hero, footer, dark sections |
+| `--forest2` | #0A5F33 | Call-to-action and mission cards |
+| `--green` | #0B6B36 | Headings, links |
+| `--leaf` | #1FD47A | Accents, glow |
+| `--mint` | #E8F5EC | Pills, stat cards, soft sections |
 
-Fonts: **Fraunces** (headings) and **Nunito Sans** (body) via Google Fonts. Change colors in the `:root` block of `assets/css/style.css`.
+Font: **Inter** (Google Fonts). Change colors in the `:root` block of `assets/css/style.css`.
 
-## Unique feature: Pahinga Corner
-A private (nothing stored or sent) guided breathing exercise (4-2-6) and a Taglish mood check-in on the home page. Not therapy; it points to crisis help when needed.
-
-## SEO included
-Unique title and meta description per page, canonical URLs, Open Graph/Twitter tags, JSON-LD (NGO, Event, FAQPage, AboutPage, ContactPage), one H1 per page, semantic landmarks, skip link, mobile-first layout.
+## Adding photos
+Every photo slot shows a green placeholder until you drop an image with the right filename into `assets/images/`. The full filename list is in `assets/images/README.txt`. Replace `logo.svg` with the official logo.
 
 ## Before launch checklist
-- [ ] Replace `https://allaboutmentalhealth.ph/` (placeholder) with the real domain in every `canonical` / `og:url` and the JSON-LD.
-- [ ] Verify crisis hotline numbers in `index.html` (#help) with the organization.
-- [ ] Add real photos to `assets/images/` (event photos, `og-image.jpg` 1200x630) with permission; add `alt` text.
-- [ ] Add `robots.txt` and `sitemap.xml` at the site root (list the 5 pages).
-- [ ] Get the organization's approval on all copy and the "45K+" stat.
-- [ ] The contact form opens the visitor's email app. For a real form backend, use Formspree/Netlify Forms in `contact.js`.
-- [ ] Submit the site to Google Search Console after deploying.
-
-## Deploy (free options)
-Netlify (drag and drop the folder), Cloudflare Pages, GitHub Pages, or Vercel.
-
----
-Built by Reymark M. Ejes as a portfolio project for All About Mental Health PH.
+- [ ] Confirm the official email with the founder: this site uses `allaboutmentalph.2025@gmail.com` (from WEBSITE.docx); the Facebook page lists `allaboutmentalhealth2021@gmail.com`.
+- [ ] Confirm the Core Values wording on About (derived from the founder's text) and the "6 areas of advocacy" stat.
+- [ ] Verify crisis hotline numbers in `index.html` (#help).
+- [ ] Add real photos (with consent) and the official logo.
+- [ ] Replace the placeholder domain `https://allaboutmentalhealth.ph/` in every canonical / `og:url` and JSON-LD.
+- [ ] Add `robots.txt` and `sitemap.xml` at the root; submit to Google Search Console.
+- [ ] Get the organization's final approval on all copy.

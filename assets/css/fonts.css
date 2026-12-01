@@ -1,0 +1,6 @@
+/* fonts.css: self-hosted variable fonts (no Google request needed)
+   Headings: Bricolage Grotesque (expressive, modern) · Body: Plus Jakarta Sans · Accent script: Caveat */
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url('../fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url('../fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;font-display:swap;src:url('../fonts/caveat-latin-wght-normal.woff2') format('woff2')}
+:root{--font-head:'Bricolage Grotesque','Plus Jakarta Sans',system-ui,sans-serif;--font-body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--font-script:'Caveat','Segoe Script',cursive}
